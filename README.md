@@ -1,4 +1,4 @@
-<h1 align='center'>Text2SQL Multi-Agent with Guardrails and Hallucination Detection</h1>
+<h1 align='center'>Text2SQL Multi-Agent with Guardrails & Hallucination Detection</h1>
 <div align='center'>A text-to-sql multi-agent system with guardrails preventing destructive operations and hallucination detection</div>
 
 <h2>Project Introduction</h2>
